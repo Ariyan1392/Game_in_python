@@ -1,7 +1,31 @@
 Please check
 
-you can control w,s,d,a
+# Simple Pygame Beginner Game
 
-in cmd type: pip install pygame
+A minimal 2D game built with Python and Pygame. This project is intended as a beginner-friendly example of a basic game loop, keyboard input, collision detection, and drawing shapes with Pygame.
 
+## Features
+
+- Simple game loop with Pygame
+- Move the player square with W, A, S, D
+- Collision detection between the player and the enemy square
+- Game-over message when the player touches the red square
+- Optional support for Persian text rendering
+
+## Requirements
+
+- Python 3.8 or newer
+- pygame
+
+Optional, only for proper Persian text rendering:
+
+- arabic-reshaper
+- python-bidi
+
+## Installation
+
+Install Pygame:
+
+```bash
+pip install pygame
 
