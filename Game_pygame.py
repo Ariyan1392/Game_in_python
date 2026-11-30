@@ -87,7 +87,7 @@ while running:
 
     # --- اگر بازی تمام شد ---
     if game_over:
-        text = font.render(shape("finsh and you winer"), True, (255, 255, 255))
+        text = font.render(shape("finهsh. you winer"), True, (255, 255, 255))
         rect = text.get_rect(center=(WIDTH // 2, HEIGHT // 2))
         screen.blit(text, rect)
 
